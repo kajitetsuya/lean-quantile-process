@@ -1,0 +1,72 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying papers when using these formalizations."
+type: software
+title: "Lean Formalization of Results on the Quantile, P-P and Integrated Quantile Processes"
+version: 0.1.0
+date-released: 2026-12-13
+license: Apache-2.0
+repository-code: "https://github.com/kajitetsuya/lean-quantile-process"
+authors:
+  - family-names: Kaji
+    given-names: Tetsuya
+    website: "https://kajitetsuya.github.io/"
+abstract: "Lean formalization of the necessary and sufficient conditions for convergence in distribution of the quantile process in L¹(0,1) and of the P–P process in L¹[0,1], and of the exact conditions for the integrated quantile process in L¹(0,1), the Alexiewicz norm and the uniform norm, with the bootstrap, the Lorenz curve, the Gini coefficient and efficiency."
+keywords:
+  - Lean 4
+  - mathlib
+  - formalization
+  - quantile process
+  - P–P process
+  - integrated quantile process
+  - empirical process
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Beare
+      given-names: Brendan K.
+    - family-names: Kaji
+      given-names: Tetsuya
+  title: "A Necessary and Sufficient Condition for Convergence in Distribution of the Quantile Process in L¹(0,1)"
+  journal: "Bernoulli"
+  status: in-press
+  year: 2026
+  doi: "10.3150/26-BEJ2003"
+  url: "https://doi.org/10.3150/26-BEJ2003"
+  identifiers:
+    - type: doi
+      value: "10.48550/arXiv.2502.01254"
+      description: "arXiv preprint, titled \"Necessary and Sufficient Conditions for Convergence in Distribution of Quantile and P-P Processes in L¹(0,1)\""
+references:
+  - type: article
+    authors:
+      - family-names: Beare
+        given-names: Brendan K.
+      - family-names: Kaji
+        given-names: Tetsuya
+    title: "Convergence in Distribution of the P–P Process in L¹[0,1]"
+    journal: "Stat"
+    volume: "15"
+    start: "e70177"
+    year: 2026
+    doi: "10.1002/sta4.70177"
+    url: "https://doi.org/10.1002/sta4.70177"
+  - type: unpublished
+    authors:
+      - family-names: Beare
+        given-names: Brendan K.
+      - family-names: Kaji
+        given-names: Tetsuya
+    title: "The Integrated Quantile Process under Heavy Tails"
+    year: 2026
+    doi: "10.48550/arXiv.2612.17959"
+    url: "https://doi.org/10.48550/arXiv.2612.17959"
+    notes: "arXiv:2612.17959"
+  - type: software
+    authors:
+      - family-names: Kaji
+        given-names: Tetsuya
+    title: "EmpiricalProcess: empirical process theory in Lean 4"
+    version: 0.1.0
+    year: 2026
+    repository-code: "https://github.com/kajitetsuya/lean-empirical-process"
+    license: Apache-2.0

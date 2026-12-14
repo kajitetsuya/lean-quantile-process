@@ -1,0 +1,30 @@
+name = "quantileProcess"
+version = "0.1.0"
+keywords = ["math", "statistics", "probability"]
+defaultTargets = ["QuantileProcess"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+autoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+# General results from empirical process theory, imported instead of proved here (see
+# QuantileProcess/External/REGISTRY.md). It pins the same Lean and Mathlib.
+[[require]]
+name = "EmpiricalProcess"
+git = "https://github.com/kajitetsuya/lean-empirical-process"
+rev = "v0.1.0"
+
+# One library. The root module `QuantileProcess` imports every module; the paper libraries are
+# the modules `QuantileProcess.QuantileL1`, `QuantileProcess.PPProcess` and
+# `QuantileProcess.IntegratedQuantile`, built by `lake build <module>`.
+[[lean_lib]]
+name = "QuantileProcess"
+roots = ["QuantileProcess"]
+globs = ["QuantileProcess.*"]

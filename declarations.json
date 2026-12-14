@@ -1,0 +1,804 @@
+{
+  "schema_version": 1,
+  "article_doi": "10.3150/26-BEJ2003",
+  "results": [
+    {
+      "key": "bern-property-q",
+      "paper": "Property Q and condition (1), p. 1",
+      "title": "Q is locally absolutely continuous on (0,1) and ∫₀¹ √(u(1−u)) dQ(u) < ∞; it implies condition (1), ∫ √(F(1−F)) < ∞",
+      "declaration": "QuantileProcess.QuantileL1.PropertyQ.lintegral_lt_top",
+      "related_declarations": [
+        "QuantileProcess.QuantileL1.PropertyQ"
+      ]
+    },
+    {
+      "key": "bern-intro-bernoulli-law",
+      "paper": "Section 1, p. 2",
+      "title": "A Bernoulli law satisfies (1), but its quantile function is not locally absolutely continuous and √n(Q_n − Q) does not converge in distribution in L¹(0,1)",
+      "declaration": "QuantileProcess.QuantileL1.bernoulli_lintegral_lt_top",
+      "related_declarations": [
+        "QuantileProcess.QuantileL1.bernoulli_not_locallyAbsCont",
+        "QuantileProcess.QuantileL1.bernoulli_not_tendstoInDistribution",
+        "QuantileProcess.QuantileL1.not_tendstoInDistribution_of_not_continuousOn"
+      ]
+    },
+    {
+      "key": "bern-intro-l1-identity",
+      "paper": "Section 1, p. 2",
+      "title": "∫₀¹ |Q_n − Q| = ∫ |F_n − F|; more generally ∫₀¹ |G⁻¹ − H⁻¹| = ∫ |G − H| for any two cdfs",
+      "declaration": "QuantileProcess.QuantileL1.lintegral_empQuantile_sub_eq",
+      "related_declarations": [
+        "QuantileProcess.QuantileL1.lintegral_quantileFn_sub_eq"
+      ]
+    },
+    {
+      "key": "bern-intro-l1-distance",
+      "paper": "Section 1, p. 2",
+      "title": "Under (1), √n ∫₀¹ |Q_n − Q| converges in distribution to ‖B∘F‖₁",
+      "declaration": "QuantileProcess.QuantileL1.tendstoInDistribution_sqrt_lintegral_quantile_sub",
+      "related_declarations": [
+        "QuantileProcess.QuantileL1.toReal_sqrt_lintegral_quantile_sub_eq_norm"
+      ]
+    },
+    {
+      "key": "bern-intro-hoeffding",
+      "paper": "Section 1, p. 1",
+      "title": "Condition (1) implies ∫₀¹ Q² < ∞, and ∫₀¹ Q² [log(1+|Q|)]^(1+δ) < ∞ for some δ > 0 implies (1)",
+      "declaration": "QuantileProcess.QuantileL1.lintegral_sq_quantileFn_lt_top",
+      "related_declarations": [
+        "QuantileProcess.QuantileL1.memLp_two_quantileFn",
+        "QuantileProcess.QuantileL1.lintegral_sdWeight_lt_top_of_log_moment"
+      ]
+    },
+    {
+      "key": "bern-intro-parzen",
+      "paper": "Section 1, display (4), p. 3",
+      "title": "The two identities (4) for the Parzen (linearly interpolated) quantile estimator Q̌_n, and their consequence for √n(Q̌_n − Q) when Q ∈ L²(0,1)",
+      "declaration": "QuantileProcess.QuantileL1.integral_abs_parzen_sub",
+      "related_declarations": [
+        "QuantileProcess.QuantileL1.integral_parzen_sub_quantile",
+        "QuantileProcess.QuantileL1.ordStat_eq_sup'",
+        "QuantileProcess.QuantileL1.ordStat_one_eq_inf'",
+        "QuantileProcess.QuantileL1.tendstoInMeasure_parzenProcN_sub",
+        "QuantileProcess.QuantileL1.propertyQ_iff_parzen"
+      ]
+    },
+    {
+      "key": "bern-thm-2-1",
+      "paper": "Theorem 2.1, p. 5",
+      "title": "The inverse map is Hadamard differentiable into L¹(0,1) at a cdf F whose quantile function is locally absolutely continuous with density q, along integrable perturbations, with derivative h ↦ −(h∘Q) q",
+      "declaration": "QuantileProcess.QuantileL1.tendsto_lintegral_quantile_perturbation",
+      "related_declarations": []
+    },
+    {
+      "key": "bern-lem-2-1",
+      "paper": "Lemma 2.1, p. 5",
+      "title": "For integrable Borel h, (h∘Q) q ∈ L¹(0,1) and ‖(h∘Q) q‖₁ ≤ ‖h‖₁",
+      "declaration": "QuantileProcess.QuantileL1.integrableOn_comp_quantileFn_mul_density",
+      "related_declarations": []
+    },
+    {
+      "key": "bern-lem-2-2",
+      "paper": "Lemma 2.2, p. 5",
+      "title": "The difference G⁻¹(u) − F⁻¹(u) of two quantile functions as an integral against dQ",
+      "declaration": "QuantileProcess.QuantileL1.quantileFn_sub_eq_integral_lsMeasure",
+      "related_declarations": []
+    },
+    {
+      "key": "bern-lem-2-3",
+      "paper": "Lemma 2.3, p. 6",
+      "title": "An L¹ bound, by ∫ |h₁ − h₂|, on the difference of two perturbation integrands",
+      "declaration": "QuantileProcess.QuantileL1.lintegral_perturbation_le",
+      "related_declarations": []
+    },
+    {
+      "key": "bern-lem-3-1",
+      "paper": "Lemma 3.1, p. 15",
+      "title": "For a Brownian bridge B, ∫₀¹ |B| dQ < ∞ almost surely if and only if ∫₀¹ √(u(1−u)) dQ(u) < ∞",
+      "declaration": "QuantileProcess.QuantileL1.ae_lintegral_bridge_lt_top_iff",
+      "related_declarations": []
+    },
+    {
+      "key": "bern-thm-3-1",
+      "paper": "Theorem 3.1, p. 15",
+      "title": "Under Property Q, √n(Q_n − Q) converges in distribution in L¹(0,1) to −qB, the L¹ Bahadur representation holds, and the bootstrap quantile process is consistent (d_BL, in probability)",
+      "declaration": "QuantileProcess.QuantileL1.quantileTheorem_of_brownianExists",
+      "related_declarations": [
+        "QuantileProcess.QuantileL1.exists_isBrownianBridge",
+        "QuantileProcess.QuantileL1.tendstoInDistribution_quantProcL1_bridge",
+        "QuantileProcess.QuantileL1.derivMap",
+        "QuantileProcess.QuantileL1.coeFn_derivMap_bridgeL1",
+        "QuantileProcess.QuantileL1.tendstoInMeasure_quantProcL1_sub_bridge",
+        "QuantileProcess.QuantileL1.tendstoInMeasure_dBL_quantBootL1"
+      ]
+    },
+    {
+      "key": "bern-lem-3-2",
+      "paper": "Lemma 3.2, p. 15",
+      "title": "Under (1), √n(F_n − F) converges in distribution in L¹(ℝ) to B∘F, and the bootstrap empirical process converges to the same limit conditionally on the data, almost surely",
+      "declaration": "QuantileProcess.QuantileL1.tendstoInDistribution_empProcL1_bridge_of_lintegral",
+      "related_declarations": [
+        "QuantileProcess.QuantileL1.ae_tendsto_dBL_bootstrap_bridge_of_lintegral"
+      ]
+    },
+    {
+      "key": "bern-thm-3-2",
+      "paper": "Theorem 3.2, p. 16",
+      "title": "If √n(Q_n − Q) converges in distribution in L¹(0,1), then Property Q holds; with Theorem 3.1, Property Q is necessary and sufficient",
+      "declaration": "QuantileProcess.QuantileL1.propertyQ_of_tendstoInDistribution_of_brownianExists",
+      "related_declarations": [
+        "QuantileProcess.QuantileL1.exists_isBrownianBridge",
+        "QuantileProcess.QuantileL1.propertyQ_of_tendstoInDistribution",
+        "QuantileProcess.QuantileL1.propertyQ_iff_exists_tendstoInDistribution",
+        "QuantileProcess.QuantileL1.quantProcN",
+        "QuantileProcess.QuantileL1.measurable_quantProcN"
+      ]
+    },
+    {
+      "key": "bern-lem-3-4",
+      "paper": "Lemma 3.4, p. 16",
+      "title": "Under (1), for 0 ≤ a ≤ b ≤ 1, E ∫ 1(a < F < b) |B∘F| ≤ liminf_n E √n ∫_a^b |Q_n − Q|",
+      "declaration": "QuantileProcess.QuantileL1.lintegral_bridge_le_liminf",
+      "related_declarations": []
+    },
+    {
+      "key": "bern-lem-a-1",
+      "paper": "Lemma A.1, p. 19",
+      "title": "Properties of the generalized inverse of a cdf: G(x) ≥ u iff G⁻¹(u) ≤ x, G(G⁻¹(u)) = u on the range of G, and G⁻¹(G(x)) = x under continuity of G⁻¹",
+      "declaration": "QuantileProcess.Core.IsCDF.le_apply_iff_quantileFn_le",
+      "related_declarations": [
+        "QuantileProcess.Core.IsCDF.apply_quantileFn_of_mem_range",
+        "QuantileProcess.Core.IsCDF.quantileFn_apply_of_continuousOn"
+      ]
+    },
+    {
+      "key": "bern-lem-a-2",
+      "paper": "Lemma A.2, p. 19",
+      "title": "Lebesgue–Stieltjes integration against dQ, with dQ[a,b) = Q(b) − Q(a)",
+      "declaration": "QuantileProcess.Core.IsCDF.integral_lsMeasure",
+      "related_declarations": [
+        "QuantileProcess.Core.IsCDF.integral_lsMeasure_supportIoo",
+        "QuantileProcess.Core.IsCDF.setIntegral_lsMeasure_Ico",
+        "QuantileProcess.Core.IsCDF.lsMeasure_Ico"
+      ]
+    },
+    {
+      "key": "bern-lem-a-3",
+      "paper": "Lemma A.3, p. 19",
+      "title": "F(Q(u)) = u for dQ-almost every u",
+      "declaration": "QuantileProcess.Core.IsCDF.ae_apply_quantileFn_eq",
+      "related_declarations": []
+    },
+    {
+      "key": "pp-definitions",
+      "paper": "Section 1, p. 1",
+      "title": "The P–P curve R = F∘Q and the P–P plot R_n = F_n∘Q_n, with their endpoint limits, and the P–P process √n(R_n − R) as an element of L¹[0,1]",
+      "declaration": "QuantileProcess.PPProcess.monotone_ppCurve",
+      "related_declarations": [
+        "QuantileProcess.PPProcess.ppCurve",
+        "QuantileProcess.PPProcess.ppPlot",
+        "QuantileProcess.PPProcess.endExt",
+        "QuantileProcess.PPProcess.monotone_ppPlot",
+        "QuantileProcess.PPProcess.ppProcN",
+        "QuantileProcess.Core.L1Unit",
+        "QuantileProcess.PPProcess.coeFn_ppProcN"
+      ]
+    },
+    {
+      "key": "pp-thm-1",
+      "paper": "Theorem 1, p. 1",
+      "title": "√n(R_n − R) converges in distribution in L¹[0,1] if and only if R is absolutely continuous",
+      "declaration": "QuantileProcess.PPProcess.exists_tendstoInDistribution_ppProcN_iff_of_brownianExists",
+      "related_declarations": [
+        "QuantileProcess.PPProcess.exists_tendstoInDistribution_ppProcN_iff",
+        "QuantileProcess.PPProcess.IIDPairSample"
+      ]
+    },
+    {
+      "key": "pp-intro-limit",
+      "paper": "Section 1, p. 2",
+      "title": "The limit is B₁∘R − r B₂, where (B₁, B₂) are the margins of a tied-down Brownian sheet with intensity a copula C of (X, Y); its law does not depend on the copula or the sheet",
+      "declaration": "QuantileProcess.PPProcess.tendstoInDistribution_ppProcN_sheet",
+      "related_declarations": [
+        "QuantileProcess.External.IsCopula",
+        "QuantileProcess.PPProcess.limitL1",
+        "QuantileProcess.PPProcess.map_limitL1_sheet_eq",
+        "QuantileProcess.PPProcess.exists_tendstoInDistribution_ppProcN_sheet",
+        "QuantileProcess.PPProcess.map_limitL1_eq",
+        "QuantileProcess.PPProcess.tendstoInMeasure_dBL_ppBoot_sheet"
+      ]
+    },
+    {
+      "key": "pp-intro-example",
+      "paper": "Section 1, p. 2",
+      "title": "R can be absolutely continuous although F and G are discontinuous; with a different F, R is not absolutely continuous",
+      "declaration": "QuantileProcess.PPProcess.ac_without_continuity",
+      "related_declarations": [
+        "QuantileProcess.PPProcess.exG",
+        "QuantileProcess.PPProcess.ppCurve",
+        "QuantileProcess.PPProcess.exF"
+      ]
+    },
+    {
+      "key": "pp-intro-sample-paths",
+      "paper": "Section 1, p. 2",
+      "title": "Every sample path u ↦ b₁(R(u)) − r(u) b₂(u) with b₁, b₂ continuous is integrable on (0,1)",
+      "declaration": "QuantileProcess.PPProcess.integrableOn_limitPath",
+      "related_declarations": [
+        "QuantileProcess.PPProcess.integrableOn_limitPath_bridge"
+      ]
+    },
+    {
+      "key": "pp-lem-1",
+      "paper": "Lemma 1, p. 3",
+      "title": "The composition map (A, B) ↦ B∘A is Hadamard differentiable into L¹[0,1] at (I, B), for B absolutely continuous with density b, tangentially to C[0,1] × C[0,1], with derivative (α, β) ↦ β + b α",
+      "declaration": "QuantileProcess.PPProcess.tendsto_lintegral_comp_perturbation",
+      "related_declarations": [
+        "QuantileProcess.PPProcess.tendsto_lintegral_density_quotient"
+      ]
+    },
+    {
+      "key": "pp-thm-2",
+      "paper": "Theorem 2, p. 3",
+      "title": "If R is absolutely continuous, √n(R_n − R) converges in distribution in L¹[0,1] to a centered Gaussian limit, and the bootstrap is consistent (d_BL, in probability)",
+      "declaration": "QuantileProcess.PPProcess.sufficiency_of_brownianExists",
+      "related_declarations": [
+        "QuantileProcess.PPProcess.sufficiency",
+        "QuantileProcess.PPProcess.ppProcN",
+        "QuantileProcess.PPProcess.map_integralMul_eq_gaussianReal",
+        "QuantileProcess.PPProcess.tendstoInMeasure_dBL_ppBoot",
+        "QuantileProcess.PPProcess.IIDPairSample"
+      ]
+    },
+    {
+      "key": "pp-lem-2",
+      "paper": "Lemma 2, p. 6",
+      "title": "The left limit of R is the quantile function of F(Y_i), and F∘Q_n is the empirical quantile function of F(Y_1), …, F(Y_n)",
+      "declaration": "QuantileProcess.PPProcess.quantile_map_eq_leftLim",
+      "related_declarations": [
+        "QuantileProcess.PPProcess.quantile_map_ae_eq",
+        "QuantileProcess.PPProcess.empQuantile_comp"
+      ]
+    },
+    {
+      "key": "pp-lem-3",
+      "paper": "Lemma 3, p. 6",
+      "title": "The second moments of √n‖R_n − R‖₁ are bounded uniformly in n; in particular the sequence is uniformly integrable",
+      "declaration": "QuantileProcess.PPProcess.lintegral_sq_ppProcN_le",
+      "related_declarations": [
+        "QuantileProcess.Core.ksSqBound",
+        "QuantileProcess.PPProcess.ofReal_setNorm_ppProcN_le"
+      ]
+    },
+    {
+      "key": "pp-thm-3",
+      "paper": "Theorem 3, p. 6",
+      "title": "If √n(R_n − R) converges in distribution in L¹[0,1], then R is absolutely continuous",
+      "declaration": "QuantileProcess.PPProcess.absolutelyContinuousOnInterval_ppCurve_of_brownianExists",
+      "related_declarations": [
+        "QuantileProcess.PPProcess.absolutelyContinuousOnInterval_ppCurve",
+        "QuantileProcess.PPProcess.ppCurve",
+        "QuantileProcess.PPProcess.ppProcN",
+        "QuantileProcess.Core.L1Unit"
+      ]
+    },
+    {
+      "key": "pp-two-samples",
+      "paper": "Section 4, p. 8",
+      "title": "Theorems 1–3 for two independent samples of sizes m(n) and n with n/(m(n)+n) → ρ ∈ [0,1)",
+      "declaration": "QuantileProcess.PPProcess.exists_tendstoInDistribution_ppProc2_iff_of_brownianExists",
+      "related_declarations": [
+        "QuantileProcess.PPProcess.ppPlot2",
+        "QuantileProcess.PPProcess.ppProc2",
+        "QuantileProcess.PPProcess.sufficiency2",
+        "QuantileProcess.PPProcess.limitL1",
+        "QuantileProcess.PPProcess.isLimitPair_prod",
+        "QuantileProcess.PPProcess.ppBoot2",
+        "QuantileProcess.PPProcess.sufficiency2_of_brownianExists",
+        "QuantileProcess.PPProcess.absolutelyContinuousOnInterval_ppCurve2_of_ratio",
+        "QuantileProcess.Core.IIDSample",
+        "QuantileProcess.PPProcess.absolutelyContinuousOnInterval_ppCurve2_of_brownianExists",
+        "QuantileProcess.PPProcess.lintegral_sq_ppProc2_le",
+        "QuantileProcess.PPProcess.exists_tendstoInDistribution_ppProc2_iff"
+      ]
+    },
+    {
+      "key": "iq-sec-2-1",
+      "paper": "Section 2.1",
+      "title": "The primitive JG̃ of the modified distribution function lies in C_e, vanishes at −∞, equals minus the mean at +∞ and determines G; C_e is closed; the integrated quantile function is continuous on [0, 1]",
+      "declaration": "QuantileProcess.Core.prim",
+      "related_declarations": [
+        "QuantileProcess.Core.prim_bot",
+        "QuantileProcess.Core.prim_top",
+        "QuantileProcess.Core.prim_coe",
+        "QuantileProcess.Core.eq_of_prim_eq",
+        "QuantileProcess.Core.intCdf_eq_prim",
+        "QuantileProcess.IntegratedQuantile.continuousOn_intQuantileFn",
+        "QuantileProcess.Core.isClosed_Ce",
+        "QuantileProcess.Core.hIdx"
+      ]
+    },
+    {
+      "key": "iq-lem-2-1",
+      "paper": "Lemma 2.1 (lem:domain), (2.2)",
+      "title": "Domain of the integrated quantile function; W_n ∈ L¹(0,1) for every n if and only if (W), and then W_n and U_n are Borel random elements",
+      "declaration": "QuantileProcess.IntegratedQuantile.integrableOn_intQuantileFn_cdf_iff",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.lintegral_quantile_neg_cdf_eq_top",
+        "QuantileProcess.IntegratedQuantile.not_integrableOn_quantile_cdf",
+        "QuantileProcess.IntegratedQuantile.integrableOn_quantile_cdf",
+        "QuantileProcess.IntegratedQuantile.lintegral_one_sub_mul_abs_quantile_cdf",
+        "QuantileProcess.IntegratedQuantile.integrableOn_iqProc_iff",
+        "QuantileProcess.IntegratedQuantile.iqProcL1",
+        "QuantileProcess.IntegratedQuantile.measurable_iqProcL1",
+        "QuantileProcess.IntegratedQuantile.primL1_iqProcL1_apply",
+        "QuantileProcess.IntegratedQuantile.measurable_primL1_iqProcL1"
+      ]
+    },
+    {
+      "key": "iq-lem-2-2",
+      "paper": "Lemma 2.2 (lem:tight-sums)",
+      "title": "Tight normalized sums with any centering c give E ξ² < ∞",
+      "declaration": "QuantileProcess.IntegratedQuantile.memLp_two_of_isTightMeasureSet_center",
+      "related_declarations": [
+        "QuantileProcess.Core.memLp_two_of_isTightMeasureSet"
+      ]
+    },
+    {
+      "key": "iq-thm-2-3",
+      "paper": "Theorem 2.3 (thm:empirical)",
+      "title": "With E|X| < ∞, J𝔽_n is tight in C_e if and only if E X² < ∞; then J𝔽_n converges in distribution in C_e to a centered Gaussian Z, and Z(α_F) = 0 almost surely",
+      "declaration": "QuantileProcess.IntegratedQuantile.memLp_two_of_isTightMeasureSet_empPrim",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.memLp_two_of_isTightMeasureSet_empPrimCe",
+        "QuantileProcess.IntegratedQuantile.isTightMeasureSet_empPrimCe_iff",
+        "QuantileProcess.IntegratedQuantile.empirical_clt_lowerEnd",
+        "QuantileProcess.IntegratedQuantile.empirical_clt_Ce_lowerEnd",
+        "QuantileProcess.IntegratedQuantile.memLp_two_of_tendstoInDistribution",
+        "QuantileProcess.IntegratedQuantile.tendstoInDistribution_of_memLp_two",
+        "QuantileProcess.IntegratedQuantile.empirical_clt_iff",
+        "QuantileProcess.IntegratedQuantile.empirical_clt_Ce",
+        "QuantileProcess.IntegratedQuantile.empPrim_eq_integral",
+        "QuantileProcess.IntegratedQuantile.measurable_empPrim",
+        "QuantileProcess.IntegratedQuantile.empPrimCe"
+      ]
+    },
+    {
+      "key": "iq-lem-2-4",
+      "paper": "Lemma 2.4 (lem:decomposition), (2.4)–(2.6)",
+      "title": "Exact decomposition of GL_G − GL_F into a linear part and a nonnegative remainder ρ, with ∫₀¹ ρ = ½ ∫ (G − F)²",
+      "declaration": "QuantileProcess.IntegratedQuantile.pathwise_decomposition",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.lintegral_pathwise_remainder",
+        "QuantileProcess.IntegratedQuantile.remainderKernel_le",
+        "QuantileProcess.IntegratedQuantile.iqProc_decomposition",
+        "QuantileProcess.IntegratedQuantile.remainderProc_nonneg",
+        "QuantileProcess.IntegratedQuantile.lintegral_remainderProc",
+        "QuantileProcess.IntegratedQuantile.integrable_empProc_sq",
+        "QuantileProcess.IntegratedQuantile.integrableOn_remainderProc"
+      ]
+    },
+    {
+      "key": "iq-lem-2-5",
+      "paper": "Lemma 2.5 (lem:linear), (2.7)–(2.10)",
+      "title": "Norms of φ_x and ψ_x in L¹(0,1) and A(0,1); E|K(X)| ≤ E X₋ + ∫_0^∞ F̄²; ∫_0^1 ψ_x = K(x) − E K(X) under (W)",
+      "declaration": "QuantileProcess.IntegratedQuantile.lintegral_intSurvivalFn_pos_eq",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.lintegral_abs_intSurvivalFn_le",
+        "QuantileProcess.IntegratedQuantile.integral_abs_intSurvivalFn_le",
+        "QuantileProcess.IntegratedQuantile.integral_psiL_eq_intSurvivalFn",
+        "QuantileProcess.IntegratedQuantile.psiL1_props",
+        "QuantileProcess.IntegratedQuantile.phiL_nonneg_iff",
+        "QuantileProcess.IntegratedQuantile.memLp_phiL",
+        "QuantileProcess.IntegratedQuantile.integral_abs_phiL_sub",
+        "QuantileProcess.IntegratedQuantile.meanL_eq_integral",
+        "QuantileProcess.IntegratedQuantile.neg_integral_finiteCdf_sub",
+        "QuantileProcess.IntegratedQuantile.norm_primL1_phiL",
+        "QuantileProcess.IntegratedQuantile.norm_primL1_phiL_sub",
+        "QuantileProcess.IntegratedQuantile.norm_primL1_psiL1_le"
+      ]
+    },
+    {
+      "key": "iq-prop-2-6",
+      "paper": "Proposition 2.6 (prop:process-decomposition), (2.12)–(2.15)",
+      "title": "W_n = S_n + R_n with R_n ≥ 0 and ‖R_n‖_A = ‖R_n‖₁; the endpoint identity (2.14); E‖R_n‖₁ = (2√n)⁻¹ ∫ F F̄ ≤ E|X|/(2√n)",
+      "declaration": "QuantileProcess.IntegratedQuantile.lintegral_lintegral_remainderProc",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.lintegral_norm_remainderProc",
+        "QuantileProcess.IntegratedQuantile.lintegral_norm_remainderProc_le",
+        "QuantileProcess.IntegratedQuantile.integral_norm_remainderProc_le",
+        "QuantileProcess.IntegratedQuantile.linear_part_eq",
+        "QuantileProcess.IntegratedQuantile.integrable_psiL_and_integral_eq_zero",
+        "QuantileProcess.IntegratedQuantile.integral_iqProc",
+        "QuantileProcess.IntegratedQuantile.integrable_intSurvivalFn"
+      ]
+    },
+    {
+      "key": "iq-lem-3-1",
+      "paper": "Lemma 3.1 (lem:tail-estimates), (3.1), (3.2)",
+      "title": "E K(X₊)² = 2 ∫_0^∞ K F̄², and the tail rates under (R3)",
+      "declaration": "QuantileProcess.IntegratedQuantile.k_square",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.three_halves"
+      ]
+    },
+    {
+      "key": "iq-lem-3-2",
+      "paper": "Lemma 3.2 (lem:K-moment)",
+      "title": "E K(X)² < ∞ if and only if (L) and (R3), and then (W) holds",
+      "declaration": "QuantileProcess.IntegratedQuantile.memLp_intSurvivalFn_iff",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.condW_of_memLp_intSurvivalFn"
+      ]
+    },
+    {
+      "key": "iq-prop-3-3",
+      "paper": "Proposition 3.3 (prop:conditions), (3.3), (3.4)",
+      "title": "(R1) ⇒ (R2) ⇒ (R3) strictly, with the β-family; every law in the family satisfies (W) and has an infinite mean",
+      "declaration": "QuantileProcess.IntegratedQuantile.TailsStrict.condW_lawB",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.TailsStrict.lawB_family",
+        "QuantileProcess.IntegratedQuantile.condC1_imp_condC2",
+        "QuantileProcess.IntegratedQuantile.condC2_imp_condC3",
+        "QuantileProcess.IntegratedQuantile.condC3_imp_condC4",
+        "QuantileProcess.IntegratedQuantile.exists_condC2_not_condC1",
+        "QuantileProcess.IntegratedQuantile.exists_condC3_not_condC2",
+        "QuantileProcess.IntegratedQuantile.exists_condC4_not_condC3",
+        "QuantileProcess.IntegratedQuantile.condC1_lawB_iff_gt",
+        "QuantileProcess.IntegratedQuantile.condC2_lawB_iff_gt",
+        "QuantileProcess.IntegratedQuantile.condC3_lawB_iff_gt"
+      ]
+    },
+    {
+      "key": "iq-lem-3-4",
+      "paper": "Lemma 3.4 (lem:remainder), (3.5), (3.6)",
+      "title": "The common remainder bound for F_n and F_n^*; the remainder is negligible under (W) and (R3)",
+      "declaration": "QuantileProcess.IntegratedQuantile.integral_remainderProc_eq",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.measure_remainder_gt_tail_le",
+        "QuantileProcess.IntegratedQuantile.integral_bootMean_ite_tail_le",
+        "QuantileProcess.IntegratedQuantile.tendsto_bootMean_remainder_of_C3",
+        "QuantileProcess.IntegratedQuantile.norm_primL1_iqProcL1_sub_linL1",
+        "QuantileProcess.IntegratedQuantile.tendstoInMeasure_primL1_iqProcL1_sub_linL1_of_C3",
+        "QuantileProcess.IntegratedQuantile.tendstoInMeasure_iqProcL1_sub_linL1_of_C3"
+      ]
+    },
+    {
+      "key": "iq-lem-3-5",
+      "paper": "Lemma 3.5 (lem:limit-kernel), (3.8)",
+      "title": "Every weak subsequential limit is centered Gaussian with covariance kernel κ",
+      "declaration": "QuantileProcess.IntegratedQuantile.limit_kernel_l1_subseq",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.limit_kernel_alex_subseq",
+        "QuantileProcess.IntegratedQuantile.integrable_limKernel"
+      ]
+    },
+    {
+      "key": "iq-lem-3-6",
+      "paper": "Lemma 3.6 (lem:linear-process)",
+      "title": "S_n converges weakly in A(0,1) under (L) and (R3), and in L¹(0,1) under (L) and (R2); proved within the proofs of Theorems 3.8 and 3.9",
+      "declaration": "QuantileProcess.Core.l1PregaussianCLT",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.lintegral_sqrt_psiL_lt_top",
+        "QuantileProcess.IntegratedQuantile.primitive_l1",
+        "QuantileProcess.IntegratedQuantile.primitive_alexiewicz"
+      ]
+    },
+    {
+      "key": "iq-lem-3-7",
+      "paper": "Lemma 3.7 (lem:two-sample), (3.10)",
+      "title": "Under (W) and E K(X)² = ∞, no deterministic centering makes U_n(1) tight",
+      "declaration": "QuantileProcess.IntegratedQuantile.two_sample",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.not_isTightMeasureSet_of_not_memLp",
+        "QuantileProcess.IntegratedQuantile.measureReal_twoSample_ge",
+        "QuantileProcess.IntegratedQuantile.tendsto_measureReal_condVar_le",
+        "QuantileProcess.IntegratedQuantile.sign_sum_card",
+        "QuantileProcess.IntegratedQuantile.paley_zygmund"
+      ]
+    },
+    {
+      "key": "iq-thm-3-8",
+      "paper": "Theorem 3.8 (thm:alexiewicz), (3.14)",
+      "title": "Under (W), weak convergence and tightness of W_n in A(0,1) and tightness of U_n(1) are each equivalent to E K(X)² < ∞; then U_n(1) ⇝ N(0, Var K(X)), with positive variance unless X is almost surely constant",
+      "declaration": "QuantileProcess.IntegratedQuantile.alexiewicz_exact",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.alexiewicz_exact_limit",
+        "QuantileProcess.IntegratedQuantile.alexiewicz_exact_limit_kernel",
+        "QuantileProcess.IntegratedQuantile.limit_kernel_alex",
+        "QuantileProcess.IntegratedQuantile.primitive_alexiewicz",
+        "QuantileProcess.IntegratedQuantile.memLp_intSurvivalFn_of_isTightMeasureSet_primL1",
+        "QuantileProcess.IntegratedQuantile.variance_intSurvivalFn_pos_iff",
+        "QuantileProcess.IntegratedQuantile.endpoint_limit",
+        "QuantileProcess.IntegratedQuantile.endpoint_limit_nondegenerate",
+        "QuantileProcess.IntegratedQuantile.intSurvivalFn_strictMonoOn",
+        "QuantileProcess.IntegratedQuantile.ae_coe_le_upperEnd",
+        "QuantileProcess.IntegratedQuantile.gaussianReal_variance_intSurvivalFn_ne_dirac",
+        "QuantileProcess.IntegratedQuantile.alexiewicz_exact_limit_nondegenerate"
+      ]
+    },
+    {
+      "key": "iq-thm-3-9",
+      "paper": "Theorem 3.9 (thm:l1)",
+      "title": "Under (W), weak convergence and tightness of W_n in L¹(0,1) are each equivalent to (L) and (R2)",
+      "declaration": "QuantileProcess.IntegratedQuantile.l1_exact",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.primitive_l1",
+        "QuantileProcess.IntegratedQuantile.primitive_l1_kernel",
+        "QuantileProcess.IntegratedQuantile.limit_kernel_l1",
+        "QuantileProcess.IntegratedQuantile.IsKernelLawL1.unique",
+        "QuantileProcess.IntegratedQuantile.leftSecondMoment_condC2_of_isTightMeasureSet"
+      ]
+    },
+    {
+      "key": "iq-cor-3-10",
+      "paper": "Corollary 3.10 (cor:finite-mean)",
+      "title": "With a finite mean, the process limits in L¹(0,1) and A(0,1), tightness of U_n(1) and E X₋² < ∞ are equivalent",
+      "declaration": "QuantileProcess.IntegratedQuantile.finite_mean_exact_of_l1",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.finite_mean_exact_limits_of_l1",
+        "QuantileProcess.IntegratedQuantile.endpoint_limit",
+        "QuantileProcess.IntegratedQuantile.finite_mean_exact",
+        "QuantileProcess.IntegratedQuantile.finite_mean_exact_limits",
+        "QuantileProcess.IntegratedQuantile.finite_mean_exact_limits_kernel",
+        "QuantileProcess.IntegratedQuantile.memLp_intSurvivalFn_of_isTightMeasureSet",
+        "QuantileProcess.IntegratedQuantile.tails_nonneg"
+      ]
+    },
+    {
+      "key": "iq-prop-4-1",
+      "paper": "Proposition 4.1 (prop:duality), (4.2)",
+      "title": "Integrated distribution/quantile duality, with the maximizers",
+      "declaration": "QuantileProcess.IntegratedQuantile.integratedDuality",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.IntegratedDuality"
+      ]
+    },
+    {
+      "key": "iq-thm-4-2",
+      "paper": "Theorem 4.2 (thm:inverse), (4.4)",
+      "title": "Uniform Hadamard differentiability of the inverse map, with the derivative (4.4) and its bound",
+      "declaration": "QuantileProcess.IntegratedQuantile.uniformHadamardDiffAt_inverse",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.hadamard_inverse_moving",
+        "QuantileProcess.IntegratedQuantile.hadamardDiffAt_inverse",
+        "QuantileProcess.IntegratedQuantile.hadamard_inverse",
+        "QuantileProcess.IntegratedQuantile.invDeriv",
+        "QuantileProcess.IntegratedQuantile.norm_invDeriv_le"
+      ]
+    },
+    {
+      "key": "iq-thm-4-3",
+      "paper": "Theorem 4.3 (thm:uniform), (4.6)",
+      "title": "With E|X| < ∞, weak convergence and tightness of W_n in C_0([0,1]) are each equivalent to E X² < ∞ and Q continuous on (0,1); the limit −Z∘Q and its covariance",
+      "declaration": "QuantileProcess.IntegratedQuantile.uniform_exact",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.uniform_exact_limit",
+        "QuantileProcess.IntegratedQuantile.quantile_clt",
+        "QuantileProcess.IntegratedQuantile.quantile_necessity",
+        "QuantileProcess.IntegratedQuantile.minQ",
+        "QuantileProcess.IntegratedQuantile.quantProcL1",
+        "QuantileProcess.IntegratedQuantile.primL1_quantProcL1",
+        "QuantileProcess.IntegratedQuantile.hIdx_extQuantile_eq_minQ",
+        "QuantileProcess.IntegratedQuantile.ae_eval_zero_of_tendstoInDistribution",
+        "QuantileProcess.IntegratedQuantile.uniform_exact_cov",
+        "QuantileProcess.IntegratedQuantile.uniform_exact_quantProcL1",
+        "QuantileProcess.IntegratedQuantile.uniform_exact_limit_cov"
+      ]
+    },
+    {
+      "key": "iq-lem-5-1",
+      "paper": "Lemma 5.1 (lem:banach-bootstrap)",
+      "title": "Bootstrap of normalized sums in a separable Banach space",
+      "declaration": "QuantileProcess.External.banachBootstrap",
+      "related_declarations": [
+        "QuantileProcess.Core.banachBootstrap_l1"
+      ]
+    },
+    {
+      "key": "iq-thm-5-2",
+      "paper": "Theorem 5.2 (thm:bootstrap-integral)",
+      "title": "Bootstrap consistency in L¹(0,1) under (L) and (R2), and in A(0,1) under E K(X)² < ∞",
+      "declaration": "QuantileProcess.IntegratedQuantile.bootstrap_integral_l1",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.bootstrap_integral_alexiewicz",
+        "QuantileProcess.IntegratedQuantile.tendsto_bootMean_remainder"
+      ]
+    },
+    {
+      "key": "iq-thm-5-3",
+      "paper": "Theorem 5.3 (thm:bootstrap-uniform)",
+      "title": "Bootstrap consistency in C_0([0,1]) under E X² < ∞ and Q continuous on (0,1)",
+      "declaration": "QuantileProcess.IntegratedQuantile.bootstrap_uniform",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.measurable_bootIqProcC",
+        "QuantileProcess.Core.condDeltaMethodAS"
+      ]
+    },
+    {
+      "key": "iq-thm-6-1-integral",
+      "paper": "Theorem 6.1 (thm:lorenz), (6.2), (6.3), (6.5)",
+      "title": "The Lorenz process in L¹(0,1) and A(0,1)",
+      "declaration": "QuantileProcess.IntegratedQuantile.lorenz_exact_integral",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.lorenz_exact_integral_of_forall_nonneg",
+        "QuantileProcess.IntegratedQuantile.lorenz_limit_l1",
+        "QuantileProcess.IntegratedQuantile.IsLorenzLawL1.unique",
+        "QuantileProcess.IntegratedQuantile.lorenz_l1_clt",
+        "QuantileProcess.IntegratedQuantile.IsLorenzLawL1.cov_kernel",
+        "QuantileProcess.IntegratedQuantile.IsLorenzLawA.cov_eval",
+        "QuantileProcess.IntegratedQuantile.IsLorenzLawL1.eq_of_cov",
+        "QuantileProcess.IntegratedQuantile.IsLorenzLawA.eq_of_cov",
+        "QuantileProcess.IntegratedQuantile.IsLorenzLawA.unique",
+        "QuantileProcess.IntegratedQuantile.lorenz_limit_l1_kernel",
+        "QuantileProcess.IntegratedQuantile.lorenz_limit_alex_kernel",
+        "QuantileProcess.IntegratedQuantile.lorenz_joint_l1",
+        "QuantileProcess.IntegratedQuantile.lorenz_joint_l1_image",
+        "QuantileProcess.IntegratedQuantile.lorenz_joint_l1_unique",
+        "QuantileProcess.IntegratedQuantile.jointRepMap",
+        "QuantileProcess.IntegratedQuantile.jointRepMap_empPrimCe",
+        "QuantileProcess.IntegratedQuantile.lorenz_joint_l1_rep",
+        "QuantileProcess.IntegratedQuantile.lorenz_joint_l1_rep_var",
+        "QuantileProcess.IntegratedQuantile.lorenz_joint_l1_rep_clt",
+        "QuantileProcess.IntegratedQuantile.empirical_clt_Ce"
+      ]
+    },
+    {
+      "key": "iq-thm-6-1-uniform",
+      "paper": "Theorem 6.1 (thm:lorenz)",
+      "title": "The Lorenz process in the uniform norm",
+      "declaration": "QuantileProcess.IntegratedQuantile.lorenz_exact_uniform",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.lorenz_exact_uniform_limit",
+        "QuantileProcess.IntegratedQuantile.lorenz_exact_uniform_limit_cov",
+        "QuantileProcess.IntegratedQuantile.lorenz_uniform_necessity",
+        "QuantileProcess.IntegratedQuantile.lorenz_uniform_of_tendsto",
+        "QuantileProcess.IntegratedQuantile.lorenz_uniform_limit_endpoints"
+      ]
+    },
+    {
+      "key": "iq-thm-6-1-bootstrap",
+      "paper": "Theorem 6.1 (thm:lorenz), (6.4)",
+      "title": "Bootstrap of the Lorenz process",
+      "declaration": "QuantileProcess.IntegratedQuantile.lorenz_bootstrap_l1",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.lorenz_bootstrap_alex",
+        "QuantileProcess.IntegratedQuantile.lorenz_bootstrap_uniform"
+      ]
+    },
+    {
+      "key": "iq-prop-6-2",
+      "paper": "Proposition 6.2 (prop:slow), (6.9)",
+      "title": "Lorenz limits at rates slower than √n",
+      "declaration": "QuantileProcess.IntegratedQuantile.lorenzSlow_tendsto_L1",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.lorenzSlow_tendsto_A",
+        "QuantileProcess.IntegratedQuantile.lorenzSlow_not_unifAsympTight",
+        "QuantileProcess.IntegratedQuantile.lorenzSlow_of_nonneg"
+      ]
+    },
+    {
+      "key": "iq-eq-6-10",
+      "paper": "Section 6.2, (6.10)",
+      "title": "The Pareto example, 1 < α < 2",
+      "declaration": "QuantileProcess.IntegratedQuantile.lorenzSlow_pareto",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.paretoStableCLT",
+        "QuantileProcess.IntegratedQuantile.lorenzSlow_pareto_of_paretoStableCLT",
+        "QuantileProcess.IntegratedQuantile.lorenzSlow_pareto_stable_properties",
+        "QuantileProcess.IntegratedQuantile.gini_of_paretoTail",
+        "QuantileProcess.IntegratedQuantile.quantile_of_paretoTail",
+        "QuantileProcess.IntegratedQuantile.lorenz_of_paretoTail",
+        "QuantileProcess.IntegratedQuantile.not_memLp_two_of_paretoTail"
+      ]
+    },
+    {
+      "key": "iq-cor-6-3",
+      "paper": "Corollary 6.3 (cor:gini), (6.11), (6.12)",
+      "title": "The Gini coefficient at the √n rate and at slower rates, and its bootstrap",
+      "declaration": "QuantileProcess.IntegratedQuantile.gini_limit",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.gini_tight_iff",
+        "QuantileProcess.IntegratedQuantile.gini_tight_iff_of_forall_nonneg",
+        "QuantileProcess.IntegratedQuantile.gini_bootstrap",
+        "QuantileProcess.IntegratedQuantile.giniInfl_eq_of_nonneg",
+        "QuantileProcess.IntegratedQuantile.integral_intSurvivalFn_eq_mean_mul",
+        "QuantileProcess.IntegratedQuantile.giniInfl",
+        "QuantileProcess.IntegratedQuantile.gini_expansion",
+        "QuantileProcess.IntegratedQuantile.gini_law",
+        "QuantileProcess.IntegratedQuantile.lorenzSlow_gini"
+      ]
+    },
+    {
+      "key": "iq-sec-7-1",
+      "paper": "Section 7.1",
+      "title": "Bounded tilts, differentiability along tilts, regularity and efficiency; local asymptotic normality along tilts",
+      "declaration": "QuantileProcess.Core.IsEfficient",
+      "related_declarations": [
+        "QuantileProcess.Core.BddScore",
+        "QuantileProcess.Core.tilt",
+        "QuantileProcess.Core.pathLaw",
+        "QuantileProcess.Core.DiffAlongTilts",
+        "QuantileProcess.Core.IsRegular",
+        "QuantileProcess.IntegratedQuantile.tiltDQM",
+        "QuantileProcess.IntegratedQuantile.lan_expansion",
+        "QuantileProcess.IntegratedQuantile.contiguous"
+      ]
+    },
+    {
+      "key": "iq-lem-7-1",
+      "paper": "Lemma 7.1 (lem:al-efficient), (7.2), (7.3)",
+      "title": "Efficiency from asymptotic linearity, with the derivative (7.3) along the paths t → 0",
+      "declaration": "QuantileProcess.IntegratedQuantile.asympLin_regular_efficient",
+      "related_declarations": [
+        "QuantileProcess.Core.DiffAlongTilts",
+        "QuantileProcess.Core.IsEfficient",
+        "QuantileProcess.IntegratedQuantile.asympLin_diffAlongTilts",
+        "QuantileProcess.IntegratedQuantile.tendsto_tilt_of_pos",
+        "QuantileProcess.IntegratedQuantile.tendsto_tilt_of_sq_bound",
+        "QuantileProcess.Core.tendsto_tiltPaths_of_pos",
+        "QuantileProcess.IntegratedQuantile.convolution_banach"
+      ]
+    },
+    {
+      "key": "iq-thm-7-2-tilts",
+      "paper": "Theorem 7.2 (thm:efficiency), (7.3)–(7.5)",
+      "title": "Bounds, the exact identity and the derivative along bounded tilts under (W)",
+      "declaration": "QuantileProcess.IntegratedQuantile.wIntegral_integral_tiltH_sq_le",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.wIntegral_norm_genLorenzL1_tilt_sub",
+        "QuantileProcess.IntegratedQuantile.wIntegral_exists_diffAlongTilts_iff",
+        "QuantileProcess.IntegratedQuantile.wIntegral_tendsto_genLorenzL1_tilt",
+        "QuantileProcess.IntegratedQuantile.tendsto_tilt_of_pos",
+        "QuantileProcess.IntegratedQuantile.tendsto_primL1_genLorenzL1_tilt"
+      ]
+    },
+    {
+      "key": "iq-thm-7-2-integral",
+      "paper": "Theorem 7.2 (thm:efficiency) (i), (ii)",
+      "title": "Efficiency in A(0,1) and L¹(0,1), including laws with an infinite mean",
+      "declaration": "QuantileProcess.IntegratedQuantile.efficiency_integral_W",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.efficiency_integral_reg",
+        "QuantileProcess.IntegratedQuantile.efficiency_alex_W",
+        "QuantileProcess.IntegratedQuantile.efficiency_alex_W_kernel",
+        "QuantileProcess.IntegratedQuantile.efficiency_integral_W_convolution",
+        "QuantileProcess.IntegratedQuantile.efficiency_alex_W_convolution"
+      ]
+    },
+    {
+      "key": "iq-thm-7-2-uniform",
+      "paper": "Theorem 7.2 (thm:efficiency) (iii)",
+      "title": "Efficiency in the uniform norm",
+      "declaration": "QuantileProcess.IntegratedQuantile.efficiency_uniform_reg",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.efficiency_uniform_reg_tilt",
+        "QuantileProcess.IntegratedQuantile.tendsto_genLorenzC_tilt",
+        "QuantileProcess.IntegratedQuantile.hadamardDiffAt_inverse"
+      ]
+    },
+    {
+      "key": "iq-cor-7-3",
+      "paper": "Corollary 7.3 (cor:lorenz-efficiency)",
+      "title": "Efficiency of the empirical Lorenz curve and of the Gini coefficient",
+      "declaration": "QuantileProcess.IntegratedQuantile.tendsto_mean_tilt",
+      "related_declarations": [
+        "QuantileProcess.IntegratedQuantile.tendsto_inv_smul_quotient",
+        "QuantileProcess.IntegratedQuantile.lorenz_efficient_l1",
+        "QuantileProcess.IntegratedQuantile.lorenz_efficient_alex",
+        "QuantileProcess.IntegratedQuantile.uniform_psi_endpoints",
+        "QuantileProcess.IntegratedQuantile.empGini_regular_efficient",
+        "QuantileProcess.IntegratedQuantile.giniEst_eq_empGini",
+        "QuantileProcess.IntegratedQuantile.giniCoef_eq_gini",
+        "QuantileProcess.IntegratedQuantile.giniGrad_eq_giniInfl",
+        "QuantileProcess.IntegratedQuantile.lorenz_efficient_unif",
+        "QuantileProcess.IntegratedQuantile.lorenz_efficient_unif_ell",
+        "QuantileProcess.IntegratedQuantile.lorenz_no_regular_of_not_memLp",
+        "QuantileProcess.IntegratedQuantile.lorenz_not_regular_l1",
+        "QuantileProcess.IntegratedQuantile.lorenz_not_regular_alex",
+        "QuantileProcess.IntegratedQuantile.lorenz_not_regular_unif",
+        "QuantileProcess.IntegratedQuantile.gini_not_regular_gini"
+      ]
+    }
+  ]
+}
